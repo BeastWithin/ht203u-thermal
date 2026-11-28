@@ -9,10 +9,10 @@ android {
 
     defaultConfig {
         applicationId = "com.beastin.ht203u"
-        minSdk = 21
+        minSdk = 29      // MediaStore saving of photos and videos (Android 10+)
         targetSdk = 33   // 34 needs RECEIVER_EXPORTED flags the bundled UVC library does not pass
-        versionCode = 1
-        versionName = "0.1"
+        versionCode = 2
+        versionName = "0.2"
     }
 
     signingConfigs {
